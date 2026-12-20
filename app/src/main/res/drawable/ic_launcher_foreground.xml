@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer emerald hood crest (strictly inside 66dp safe zone: x in [24..84], y in [22..86]) -->
+    <path
+        android:fillColor="#FF00C853"
+        android:strokeColor="#FF05080B"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M54,23 L78,34 L82,63 L66,83 L54,87 L42,83 L26,63 L30,34 Z" />
+    <!-- Inner dark hood shadow -->
+    <path
+        android:fillColor="#FF071A12"
+        android:pathData="M54,29 L72,38 L75,61 L63,77 L54,81 L45,77 L33,61 L36,38 Z" />
+    <!-- Iron mask plate -->
+    <path
+        android:fillColor="#FFD8E2EC"
+        android:strokeColor="#FF05080B"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M54,34 L67,40 L69,58 L61,73 L54,76 L47,73 L39,58 L41,40 Z" />
+    <!-- Brow shadow ridge -->
+    <path
+        android:fillColor="#FF9AA8B8"
+        android:pathData="M41,40 L54,34 L67,40 L66,48 L54,51 L42,48 Z" />
+    <!-- Cheek metallic shadow -->
+    <path
+        android:fillColor="#FFB0BEC5"
+        android:pathData="M54,51 L69,58 L61,73 L54,76 Z" />
+    <!-- Glowing neon emerald eyes -->
+    <path
+        android:fillColor="#FF00FF87"
+        android:pathData="M43,50 L51,53 L49,56 L42,54 Z M65,50 L57,53 L59,56 L66,54 Z" />
+    <!-- Grille mouth slits -->
+    <path
+        android:fillColor="#FF0D1B1E"
+        android:pathData="M47,62 L61,62 L60,64.5 L48,64.5 Z M48.5,67 L59.5,67 L58.5,69.5 L49.5,69.5 Z" />
+    <!-- Small gold clasp dots -->
+    <path
+        android:fillColor="#FFFFD600"
+        android:pathData="M34,63 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 M74,63 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+</vector>

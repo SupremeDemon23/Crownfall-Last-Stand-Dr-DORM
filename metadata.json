@@ -1,0 +1,6 @@
+{
+  "name": "Crownfall: Last Stand",
+  "description": "Turn-based comic-book RPG boss fight against Lord Dread with 15 original heroes including Dr. Dread, animated chubby fighters, War Council villains, Armory Shop, and AI villain taunts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

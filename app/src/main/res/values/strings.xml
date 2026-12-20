@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Crownfall: Last Stand</string>
+    <string name="story_subtitle">Lord Dread has conquered Earth. Pick your champion to shatter his Drakonian empire!</string>
+    <string name="select_hero_header">PICK YOUR HERO</string>
+    <string name="fight_button">ENTER BATTLE</string>
+    <string name="change_hero">HEROES</string>
+    <string name="action_attack">ATTACK</string>
+    <string name="action_defend">DEFEND</string>
+    <string name="action_special">SPECIAL</string>
+    <string name="battle_log_title">BATTLE LOG</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="switch_hero">SWITCH HERO</string>
+    <string name="victory_title">EARTH IS SAVED!</string>
+    <string name="defeat_title">DREAD REIGNS</string>
+    <string name="taunt_button">TAUNT</string>
+    <string name="taunt_modal_title">TALK TO LORD DREAD</string>
+</resources>
